@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Noto Serif", serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.authform{
+    border:1px solid gray ;
+    width: 100%;
+    max-width: 50%;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;    
+    border-radius: 10px;
+    position: relative;
+    margin: 200px 400px;
+
+}
+
+.authform label{
+    width: 100%;
+    max-width: 55%;
+    font-weight:600 ;
+
+}
+.authform input{
+    width: 100%;
+    max-width: 55%;
+    height: 2rem;
+    font-size: medium;
+
+}
+ button{
+    background-color: red;
+    width: 6rem;
+    color: white;
+    padding: 10px 0;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+    font-size:15px ;
+    margin: 1rem;
+ }
